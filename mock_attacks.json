@@ -1,0 +1,91 @@
+{
+  "classified_attacks": [
+    {
+      "id": "1",
+      "timestamp": "2025-10-04 16:45:23",
+      "source_ip": "192.168.1.100",
+      "attack_type": "Brute Force",
+      "severity": "High",
+      "description": "45 failed SSH login attempts in 2 minutes",
+      "target_port": "22",
+      "protocol": "SSH",
+      "username_attempted": "root",
+      "attempt_count": 45,
+      "duration_seconds": 120,
+      "country": "United States"
+    },
+    {
+      "id": "2",
+      "timestamp": "2025-10-04 16:42:10",
+      "source_ip": "203.0.113.45",
+      "attack_type": "Port Scanning",
+      "severity": "Medium",
+      "description": "Sequential port scanning on multiple services",
+      "target_port": "22,80,443,21",
+      "protocol": "Multiple",
+      "scanned_ports": 15,
+      "duration_seconds": 85,
+      "country": "China"
+    },
+    {
+      "id": "3",
+      "timestamp": "2025-10-04 16:38:55",
+      "source_ip": "10.0.0.78",
+      "attack_type": "Malware Distribution",
+      "severity": "Critical",
+      "description": "Known malware signature detected in payload",
+      "target_port": "22",
+      "protocol": "SSH",
+      "malware_family": "Mirai",
+      "payload_size": "2.3KB",
+      "country": "Russia"
+    },
+    {
+      "id": "4",
+      "timestamp": "2025-10-04 16:35:30",
+      "source_ip": "172.16.254.12",
+      "attack_type": "Dictionary Attack",
+      "severity": "High",
+      "description": "Systematic username/password combination attempts",
+      "target_port": "22",
+      "protocol": "SSH",
+      "username_attempted": "admin,user,test,guest",
+      "attempt_count": 128,
+      "duration_seconds": 210,
+      "country": "Brazil"
+    },
+    {
+      "id": "5",
+      "timestamp": "2025-10-04 16:30:15",
+      "source_ip": "198.51.100.23",
+      "attack_type": "Vulnerability Exploit",
+      "severity": "Critical",
+      "description": "Attempted CVE-2024-1234 exploit on SSH service",
+      "target_port": "22",
+      "protocol": "SSH",
+      "cve_id": "CVE-2024-1234",
+      "exploit_type": "Buffer Overflow",
+      "country": "North Korea"
+    },
+    {
+      "id": "6",
+      "timestamp": "2025-10-04 16:25:40",
+      "source_ip": "203.0.113.89",
+      "attack_type": "Slowloris Attack",
+      "severity": "Medium",
+      "description": "Partial HTTP requests to exhaust server resources",
+      "target_port": "80",
+      "protocol": "HTTP",
+      "connection_count": 350,
+      "duration_seconds": 600,
+      "country": "India"
+    }
+  ],
+  "summary": {
+    "total_attacks": 6,
+    "high_severity": 2,
+    "critical_severity": 2,
+    "medium_severity": 2,
+    "last_updated": "2025-10-04 16:56:47"
+  }
+}

